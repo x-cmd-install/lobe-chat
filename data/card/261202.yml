@@ -1,0 +1,199 @@
+about:
+  description: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
+  license: NOASSERTION
+  homepage: https://lobehub.com
+  head: c6d0a09
+  archived: false
+  latestVersion: "v0.0.0-nightly.pr24217.42789"
+  latestRelease: "v2.3.6"
+  latestPrerelease: "v0.0.0-nightly.pr24217.42789"
+  collectedAt: 2026-12-02T22:09:56Z
+timeline:
+  created: 2023-05-21
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-11-24
+  lastPrerelease: 2026-12-02
+popularity:
+  star: 86371
+  watcher: 313
+  fork: 16388
+  release: 3229
+  contributor: 374
+  pullRequest: 15239
+  issue: 6735
+language:
+  TypeScript: 140113922
+  JavaScript: 1075924
+  Shell: 327055
+  HTML: 264762
+  PLpgSQL: 145394
+  Python: 61509
+  Objective-C++: 48288
+  Gherkin: 34981
+  CSS: 18945
+  Dockerfile: 14940
+  MDX: 11809
+  Jupyter Notebook: 6314
+  Roff: 5413
+  TeX: 1797
+  Jinja: 575
+totalBytes: 142131628
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 72
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-03
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-03
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-05
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 3229
+  mergedPR: 11765
+  openPR: 914
+  closedIssue: 6272
+  openIssue: 463
+  commit: 17096
+---
+path: /home/runner/.x-repo/github.com/lobehub/lobe-chat
+collectedAt: 2026-12-02T22:11:04Z
+loc:
+  TypeScript:
+    code: 2618986
+    comments: 315719
+    blanks: 374521
+    files: 19276
+  Json:
+    code: 1023161
+    comments: 0
+    blanks: 1
+    files: 1439
+  Tsx:
+    code: 527168
+    comments: 33222
+    blanks: 60134
+    files: 5098
+  Yaml:
+    code: 68581
+    comments: 2046
+    blanks: 2320
+    files: 20
+  JavaScript:
+    code: 11556
+    comments: 650
+    blanks: 1222
+    files: 107
+  Sql:
+    code: 8812
+    comments: 785
+    blanks: 120
+    files: 237
+  Html:
+    code: 3389
+    comments: 21
+    blanks: 225
+    files: 19
+  Toml:
+    code: 1546
+    comments: 91
+    blanks: 117
+    files: 47
+  Sh:
+    code: 1323
+    comments: 222
+    blanks: 156
+    files: 9
+  ObjectiveCpp:
+    code: 1015
+    comments: 29
+    blanks: 156
+    files: 3
+  Gherkin:
+    code: 726
+    comments: 84
+    blanks: 136
+    files: 19
+  Css:
+    code: 479
+    comments: 51
+    blanks: 94
+    files: 10
+  Dockerfile:
+    code: 237
+    comments: 108
+    blanks: 42
+    files: 2
+  Tex:
+    code: 70
+    comments: 0
+    blanks: 42
+    files: 1
+  Svg:
+    code: 17
+    comments: 0
+    blanks: 0
+    files: 2
+  Jupyter:
+    code: 4
+    comments: 2
+    blanks: 1
+    files: 4
+  Markdown:
+    code: 0
+    comments: 40652
+    blanks: 28578
+    files: 108
+  Text:
+    code: 0
+    comments: 835
+    blanks: 140
+    files: 7
+total:
+  code: 4271472
+  comments: 394779
+  blanks: 468305
+  files: 26408
+---
+
+---
