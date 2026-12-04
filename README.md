@@ -14,13 +14,13 @@ x install lobe-chat
 
 ## Code insight
 
-Total: **4,267,070** lines of code across **25940** files in the top 5 languages.
+Total: **4,258,977** lines of code across **25866** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,618,986 | 315,719 | 374,521 | 19276 |
-| Json | 1,023,161 | 0 | 1 | 1439 |
-| Tsx | 527,168 | 33,222 | 60,134 | 5098 |
+| TypeScript | 2,603,490 | 314,342 | 373,044 | 19191 |
+| Json | 1,029,199 | 0 | 1 | 1439 |
+| Tsx | 528,528 | 33,303 | 60,266 | 5109 |
 | Yaml | 68,581 | 2,046 | 2,320 | 20 |
 | JavaScript | 11,556 | 650 | 1,222 | 107 |
 
@@ -32,55 +32,56 @@ Total: **4,267,070** lines of code across **25940** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v0.0.0-nightly.pr24217.42789` (2026-11-24)
-- **Last commit**: 2026-12-02
-- **Assets in release**: 22
+- **Latest**: `v2.3.8-canary.1` (2026-12-03)
+- **Last commit**: 2026-12-04
+- **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 86,371 · **Forks**: 16,388 · **Open issues**: 6,735 · **Contributors**: 374
+- **Stars**: 86,412 · **Forks**: 16,394 · **Open issues**: 6,738 · **Contributors**: 374
 
 ## Totals (cumulative)
 
-- **Releases**: 3229 · **Merged PRs**: 11765 · **Open PRs**: 914 · **Closed issues**: 6272 · **Open issues**: 463 · **Commits**: 17096
+- **Releases**: 3233 · **Merged PRs**: 11806 · **Open PRs**: 918 · **Closed issues**: 6272 · **Open issues**: 466 · **Commits**: 17137
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 72 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-07 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-12 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-04 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [desktop-published.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/desktop-published.v1.json) | 492 B | `other` |
-| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/desktop-sources.v1.json) | 301 B | `other` |
-| [latest-linux.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/latest-linux.yml) | 6.8 KiB | `other` |
-| [latest-mac-arm64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/latest-mac-arm64.yml) | 6.3 KiB | `other` |
-| [latest-mac-x64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/latest-mac-x64.yml) | 6.3 KiB | `other` |
-| [latest-mac.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/latest-mac.yml) | 6.9 KiB | `other` |
-| [latest.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/latest.yml) | 5.8 KiB | `other` |
-| [LobeHub-2.3.6-arm64-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-arm64-mac.zip) | 171.0 MiB | `other` |
-| [LobeHub-2.3.6-arm64-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-arm64-mac.zip.blockmap) | 183.8 KiB | `other` |
-| [LobeHub-2.3.6-arm64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-arm64.dmg) | 161.6 MiB | `other` |
-| [LobeHub-2.3.6-arm64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-arm64.dmg.blockmap) | 172.9 KiB | `other` |
-| [LobeHub-2.3.6-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-mac.zip) | 177.0 MiB | `other` |
-| [LobeHub-2.3.6-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-mac.zip.blockmap) | 189.2 KiB | `other` |
-| [LobeHub-2.3.6-setup.exe](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-setup.exe) | 150.4 MiB | `other` |
-| [LobeHub-2.3.6-setup.exe.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-setup.exe.blockmap) | 162.4 KiB | `other` |
-| [LobeHub-2.3.6-x64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-x64.dmg) | 166.5 MiB | `other` |
-| [LobeHub-2.3.6-x64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6-x64.dmg.blockmap) | 177.7 KiB | `other` |
-| [LobeHub-2.3.6.AppImage](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/LobeHub-2.3.6.AppImage) | 175.7 MiB | `other` |
-| [lobehub-desktop-2.3.6.tar.gz](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/lobehub-desktop-2.3.6.tar.gz) | 166.9 MiB | `native/unknown` |
-| [lobehub-desktop-2.3.6.x86_64.rpm](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/lobehub-desktop-2.3.6.x86_64.rpm) | 122.7 MiB | `runtime/rpm/x86_64` |
-| [lobehub-desktop_2.3.6_amd64.deb](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/lobehub-desktop_2.3.6_amd64.deb) | 140.4 MiB | `runtime/deb/amd64` |
-| [lobehub-desktop_2.3.6_amd64.snap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.6/lobehub-desktop_2.3.6_amd64.snap) | 151.6 MiB | `other` |
+| [desktop-published.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-published.v1.json) | 492 B | `other` |
+| [desktop-sources.failed-run-47107653321.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-sources.failed-run-47107653321.json) | 301 B | `other` |
+| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-sources.v1.json) | 564 B | `other` |
+| [latest-linux.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-linux.yml) | 9.9 KiB | `other` |
+| [latest-mac-arm64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac-arm64.yml) | 9.4 KiB | `other` |
+| [latest-mac-x64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac-x64.yml) | 9.4 KiB | `other` |
+| [latest-mac.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac.yml) | 10.0 KiB | `other` |
+| [latest.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest.yml) | 8.9 KiB | `other` |
+| [LobeHub-2.3.7-arm64-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip) | 172.3 MiB | `other` |
+| [LobeHub-2.3.7-arm64-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip.blockmap) | 185.1 KiB | `other` |
+| [LobeHub-2.3.7-arm64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg) | 162.7 MiB | `other` |
+| [LobeHub-2.3.7-arm64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg.blockmap) | 173.8 KiB | `other` |
+| [LobeHub-2.3.7-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip) | 178.3 MiB | `other` |
+| [LobeHub-2.3.7-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip.blockmap) | 190.2 KiB | `other` |
+| [LobeHub-2.3.7-setup.exe](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe) | 151.4 MiB | `other` |
+| [LobeHub-2.3.7-setup.exe.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe.blockmap) | 162.5 KiB | `other` |
+| [LobeHub-2.3.7-x64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg) | 167.7 MiB | `other` |
+| [LobeHub-2.3.7-x64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg.blockmap) | 180.3 KiB | `other` |
+| [LobeHub-2.3.7.AppImage](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7.AppImage) | 177.1 MiB | `other` |
+| [lobehub-desktop-2.3.7.tar.gz](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop-2.3.7.tar.gz) | 168.1 MiB | `native/unknown` |
+| [lobehub-desktop-2.3.7.x86_64.rpm](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop-2.3.7.x86_64.rpm) | 123.6 MiB | `runtime/rpm/x86_64` |
+| [lobehub-desktop_2.3.7_amd64.deb](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.deb) | 141.0 MiB | `runtime/deb/amd64` |
+| [lobehub-desktop_2.3.7_amd64.snap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.snap) | 152.8 MiB | `other` |
 
 ## Improve this data
 
@@ -91,4 +92,4 @@ Install metadata for lobe-chat lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:11:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:35:55Z._
