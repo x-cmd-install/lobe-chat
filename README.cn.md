@@ -14,15 +14,15 @@ x install lobe-chat
 
 ## 代码洞察
 
-合计: **4,371,498** 行代码（覆盖前 5 种语言、共 **26386** 个文件）。
+合计: **4,440,962** 行代码（覆盖前 5 种语言、共 **26466** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 2,667,782 | 324,908 | 381,585 | 19617 |
-| Json | 1,040,028 | 0 | 1 | 1440 |
-| Tsx | 539,585 | 33,915 | 61,404 | 5200 |
-| Yaml | 94,310 | 2,048 | 2,523 | 20 |
-| JavaScript | 11,740 | 650 | 1,239 | 109 |
+| TypeScript | 2,677,947 | 326,643 | 383,010 | 19685 |
+| Json | 1,098,363 | 0 | 1 | 1440 |
+| Tsx | 540,412 | 34,085 | 61,516 | 5210 |
+| Yaml | 94,331 | 2,048 | 2,525 | 20 |
+| JavaScript | 11,851 | 667 | 1,253 | 111 |
 
 ## 源代码
 
@@ -32,56 +32,34 @@ x install lobe-chat
 
 ## 发布
 
-- **最新版本**: `v0.0.0-nightly.pr24636.43792` (2026-12-03)
-- **最近提交**: 2026-12-09
-- **Release 含资产**: 23 个
+- **最新版本**: `v2.3.9-canary.1` (2026-12-10)
+- **最近提交**: 2026-12-10
+- **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 86,560 · **Fork**: 16,422 · **开放 issue**: 6,767 · **贡献者**: 374
+- **Star**: 86,579 · **Fork**: 16,425 · **开放 issue**: 6,771 · **贡献者**: 374
 
 ## 累计统计
 
-- **发布数**: 3243 · **已合并 PR**: 12054 · **开放 PR**: 926 · **已关闭 issue**: 6281 · **开放 issue**: 486 · **提交数**: 17382
+- **发布数**: 3251 · **已合并 PR**: 12119 · **开放 PR**: 934 · **已关闭 issue**: 6286 · **开放 issue**: 485 · **提交数**: 17446
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 77 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 85 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [desktop-published.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-published.v1.json) | 492 B | `other` |
-| [desktop-sources.failed-run-47107653321.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-sources.failed-run-47107653321.json) | 301 B | `other` |
-| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/desktop-sources.v1.json) | 564 B | `other` |
-| [latest-linux.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-linux.yml) | 9.9 KiB | `other` |
-| [latest-mac-arm64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac-arm64.yml) | 9.4 KiB | `other` |
-| [latest-mac-x64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac-x64.yml) | 9.4 KiB | `other` |
-| [latest-mac.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest-mac.yml) | 10.0 KiB | `other` |
-| [latest.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/latest.yml) | 8.9 KiB | `other` |
-| [LobeHub-2.3.7-arm64-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip) | 172.3 MiB | `other` |
-| [LobeHub-2.3.7-arm64-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip.blockmap) | 185.1 KiB | `other` |
-| [LobeHub-2.3.7-arm64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg) | 162.7 MiB | `other` |
-| [LobeHub-2.3.7-arm64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg.blockmap) | 173.8 KiB | `other` |
-| [LobeHub-2.3.7-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip) | 178.3 MiB | `other` |
-| [LobeHub-2.3.7-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip.blockmap) | 190.2 KiB | `other` |
-| [LobeHub-2.3.7-setup.exe](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe) | 151.4 MiB | `other` |
-| [LobeHub-2.3.7-setup.exe.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe.blockmap) | 162.5 KiB | `other` |
-| [LobeHub-2.3.7-x64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg) | 167.7 MiB | `other` |
-| [LobeHub-2.3.7-x64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg.blockmap) | 180.3 KiB | `other` |
-| [LobeHub-2.3.7.AppImage](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7.AppImage) | 177.1 MiB | `other` |
-| [lobehub-desktop-2.3.7.tar.gz](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop-2.3.7.tar.gz) | 168.1 MiB | `native/unknown` |
-| [lobehub-desktop-2.3.7.x86_64.rpm](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop-2.3.7.x86_64.rpm) | 123.6 MiB | `runtime/rpm/x86_64` |
-| [lobehub-desktop_2.3.7_amd64.deb](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.deb) | 141.0 MiB | `runtime/deb/amd64` |
-| [lobehub-desktop_2.3.7_amd64.snap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.snap) | 152.8 MiB | `other` |
+| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.8/desktop-sources.v1.json) | 301 B | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +70,4 @@ lobe-chat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:34:51Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:12:52Z._
