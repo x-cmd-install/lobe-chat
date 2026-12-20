@@ -14,15 +14,15 @@ x install lobe-chat
 
 ## Code insight
 
-Total: **4,612,703** lines of code across **27353** files in the top 5 languages.
+Total: **4,618,031** lines of code across **27395** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,796,772 | 344,425 | 399,237 | 20497 |
-| Json | 1,109,550 | 0 | 1 | 1440 |
-| Tsx | 547,422 | 34,508 | 62,373 | 5277 |
-| Yaml | 125,163 | 2,056 | 2,565 | 20 |
-| JavaScript | 12,852 | 707 | 1,370 | 119 |
+| TypeScript | 2,801,013 | 345,024 | 399,877 | 20534 |
+| Json | 1,111,127 | 0 | 1 | 1441 |
+| Tsx | 547,090 | 34,516 | 62,397 | 5280 |
+| Yaml | 124,994 | 2,051 | 2,562 | 20 |
+| JavaScript | 12,861 | 710 | 1,372 | 120 |
 
 ## Source
 
@@ -32,34 +32,55 @@ Total: **4,612,703** lines of code across **27353** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v2.3.11-canary.1` (2026-12-18)
-- **Last commit**: 2026-12-19
-- **Assets in release**: 1
+- **Latest**: `v2.3.11` (2026-12-20)
+- **Last commit**: 2026-12-20
+- **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 86,767 · **Forks**: 16,443 · **Open issues**: 6,805 · **Contributors**: 375
+- **Stars**: 86,784 · **Forks**: 16,451 · **Open issues**: 6,807 · **Contributors**: 375
 
 ## Totals (cumulative)
 
-- **Releases**: 3261 · **Merged PRs**: 12540 · **Open PRs**: 956 · **Closed issues**: 6320 · **Open issues**: 485 · **Commits**: 17865
+- **Releases**: 3262 · **Merged PRs**: 12571 · **Open PRs**: 947 · **Closed issues**: 6324 · **Open issues**: 483 · **Commits**: 17895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 60 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 61 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.10/desktop-sources.v1.json) | 302 B | `other` |
+| [desktop-published.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/desktop-published.v1.json) | 493 B | `other` |
+| [desktop-sources.v1.json](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/desktop-sources.v1.json) | 602 B | `other` |
+| [latest-linux.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/latest-linux.yml) | 4.4 KiB | `other` |
+| [latest-mac-arm64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/latest-mac-arm64.yml) | 3.9 KiB | `other` |
+| [latest-mac-x64.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/latest-mac-x64.yml) | 3.9 KiB | `other` |
+| [latest-mac.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/latest-mac.yml) | 4.5 KiB | `other` |
+| [latest.yml](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/latest.yml) | 3.5 KiB | `other` |
+| [LobeHub-2.3.11-arm64-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-arm64-mac.zip) | 179.2 MiB | `other` |
+| [LobeHub-2.3.11-arm64-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-arm64-mac.zip.blockmap) | 192.3 KiB | `other` |
+| [LobeHub-2.3.11-arm64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-arm64.dmg) | 169.4 MiB | `other` |
+| [LobeHub-2.3.11-arm64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-arm64.dmg.blockmap) | 182.2 KiB | `other` |
+| [LobeHub-2.3.11-mac.zip](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-mac.zip) | 185.2 MiB | `other` |
+| [LobeHub-2.3.11-mac.zip.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-mac.zip.blockmap) | 198.5 KiB | `other` |
+| [LobeHub-2.3.11-setup.exe](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-setup.exe) | 155.6 MiB | `other` |
+| [LobeHub-2.3.11-setup.exe.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-setup.exe.blockmap) | 168.4 KiB | `other` |
+| [LobeHub-2.3.11-x64.dmg](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-x64.dmg) | 174.2 MiB | `other` |
+| [LobeHub-2.3.11-x64.dmg.blockmap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11-x64.dmg.blockmap) | 188.7 KiB | `other` |
+| [LobeHub-2.3.11.AppImage](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/LobeHub-2.3.11.AppImage) | 184.3 MiB | `other` |
+| [lobehub-desktop-2.3.11.tar.gz](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/lobehub-desktop-2.3.11.tar.gz) | 174.9 MiB | `native/unknown` |
+| [lobehub-desktop-2.3.11.x86_64.rpm](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/lobehub-desktop-2.3.11.x86_64.rpm) | 129.3 MiB | `runtime/rpm/x86_64` |
+| [lobehub-desktop_2.3.11_amd64.deb](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/lobehub-desktop_2.3.11_amd64.deb) | 146.7 MiB | `runtime/deb/amd64` |
+| [lobehub-desktop_2.3.11_amd64.snap](https://github.com/lobehub/lobe-chat/releases/download/v2.3.11/lobehub-desktop_2.3.11_amd64.snap) | 159.0 MiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +91,4 @@ Install metadata for lobe-chat lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:56Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:23:24Z._
