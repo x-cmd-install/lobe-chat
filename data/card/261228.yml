@@ -1,0 +1,217 @@
+about:
+  description: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
+  license: NOASSERTION
+  homepage: https://lobehub.com
+  head: 3c611b7
+  archived: false
+  latestVersion: "v2.3.13-canary.3"
+  latestRelease: "v2.3.12"
+  latestPrerelease: "v2.3.13-canary.3"
+  collectedAt: 2026-12-28T07:01:20Z
+timeline:
+  created: 2023-05-21
+  lastCommit: 2026-12-28
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-26
+  lastPrerelease: 2026-12-27
+popularity:
+  star: 86977
+  watcher: 356
+  fork: 16515
+  release: 3268
+  contributor: 380
+  pullRequest: 16852
+  issue: 6837
+language:
+  TypeScript: 156706029
+  JavaScript: 1154504
+  Go: 447726
+  Shell: 332792
+  HTML: 276091
+  Objective-C++: 172166
+  PLpgSQL: 150302
+  Python: 64473
+  Gherkin: 35020
+  CSS: 30007
+  Objective-C: 20485
+  Dockerfile: 16266
+  MDX: 11809
+  Roff: 6482
+  Jupyter Notebook: 6314
+  C++: 2272
+  TeX: 1797
+  Jinja: 575
+totalBytes: 159435110
+recent:
+  last30d:
+    since: 2026-11-28
+    release: 52
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-29
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-29
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-01
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-02
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 3268
+  mergedPR: 13065
+  openPR: 905
+  closedIssue: 6356
+  openIssue: 481
+  commit: 18400
+---
+path: /home/runner/.x-repo/github.com/lobehub/lobe-chat
+collectedAt: 2026-12-28T07:03:58Z
+loc:
+  TypeScript:
+    code: 2941614
+    comments: 359372
+    blanks: 417662
+    files: 21690
+  Json:
+    code: 1134047
+    comments: 0
+    blanks: 1
+    files: 1443
+  Tsx:
+    code: 557754
+    comments: 35643
+    blanks: 64043
+    files: 5466
+  Yaml:
+    code: 127386
+    comments: 2059
+    blanks: 2641
+    files: 23
+  Go:
+    code: 17533
+    comments: 1532
+    blanks: 1904
+    files: 96
+  Sql:
+    code: 15878
+    comments: 926
+    blanks: 2524
+    files: 276
+  JavaScript:
+    code: 13288
+    comments: 758
+    blanks: 1429
+    files: 124
+  ObjectiveCpp:
+    code: 3641
+    comments: 179
+    blanks: 525
+    files: 18
+  Html:
+    code: 3429
+    comments: 21
+    blanks: 225
+    files: 20
+  Toml:
+    code: 1888
+    comments: 113
+    blanks: 142
+    files: 54
+  Sh:
+    code: 1323
+    comments: 222
+    blanks: 156
+    files: 9
+  Css:
+    code: 843
+    comments: 66
+    blanks: 175
+    files: 10
+  Gherkin:
+    code: 726
+    comments: 84
+    blanks: 136
+    files: 19
+  CHeader:
+    code: 427
+    comments: 108
+    blanks: 125
+    files: 14
+  Protobuf:
+    code: 325
+    comments: 91
+    blanks: 79
+    files: 5
+  Dockerfile:
+    code: 245
+    comments: 118
+    blanks: 50
+    files: 2
+  Tex:
+    code: 70
+    comments: 0
+    blanks: 42
+    files: 1
+  Svg:
+    code: 17
+    comments: 0
+    blanks: 0
+    files: 2
+  Jupyter:
+    code: 4
+    comments: 2
+    blanks: 1
+    files: 4
+  Markdown:
+    code: 0
+    comments: 40246
+    blanks: 28501
+    files: 107
+  Text:
+    code: 0
+    comments: 835
+    blanks: 140
+    files: 7
+total:
+  code: 4825025
+  comments: 442656
+  blanks: 520806
+  files: 29390
+---
+
+---
