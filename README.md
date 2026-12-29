@@ -14,15 +14,15 @@ x install lobe-chat
 
 ## Code insight
 
-Total: **4,820,438** lines of code across **28718** files in the top 5 languages.
+Total: **5,066,890** lines of code across **30007** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 2,941,614 | 359,372 | 417,662 | 21690 |
-| Json | 1,134,047 | 0 | 1 | 1443 |
-| Tsx | 557,754 | 35,643 | 64,043 | 5466 |
-| Yaml | 127,386 | 2,059 | 2,641 | 23 |
-| Go | 17,533 | 1,532 | 1,904 | 96 |
+| TypeScript | 3,033,665 | 367,407 | 426,334 | 22285 |
+| Json | 1,152,373 | 0 | 1 | 1584 |
+| Tsx | 560,986 | 35,832 | 64,381 | 5500 |
+| Yaml | 127,440 | 2,060 | 2,642 | 23 |
+| Go | 124,679 | 9,219 | 10,301 | 615 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **4,820,438** lines of code across **28718** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v2.3.13-canary.3` (2026-12-26)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.0.0-nightly.pr26156.47310` (2026-12-26)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 86,977 · **Forks**: 16,515 · **Open issues**: 6,837 · **Contributors**: 380
+- **Stars**: 87,003 · **Forks**: 16,523 · **Open issues**: 6,841 · **Contributors**: 382
 
 ## Totals (cumulative)
 
-- **Releases**: 3268 · **Merged PRs**: 13065 · **Open PRs**: 905 · **Closed issues**: 6356 · **Open issues**: 481 · **Commits**: 18400
+- **Releases**: 3269 · **Merged PRs**: 13148 · **Open PRs**: 904 · **Closed issues**: 6366 · **Open issues**: 475 · **Commits**: 18482
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 52 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 52 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for lobe-chat lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:04:16Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:46Z._
