@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 493,
       "digest": "sha256:026afa9bb516e146f11af617ead78f50e088302210eb7cc2248a8579e94d5152",
-      "download_count": 44,
+      "download_count": 47,
       "created_at": "2026-12-26T05:28:03Z",
       "updated_at": "2026-12-26T05:28:03Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/desktop-published.v1.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 302,
       "digest": "sha256:d276eebbc99131ca897442967f0dc6134ee78b287fbd3e12e5f16b7f59830c08",
-      "download_count": 34,
+      "download_count": 36,
       "created_at": "2026-12-26T04:35:00Z",
       "updated_at": "2026-12-26T04:35:00Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/desktop-sources.v1.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29077,
       "digest": "sha256:cbc25dcb048d00026174e5c33b53df8bbe48bdc0e90944f3a1efcfb024c55198",
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:35Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/latest-linux.yml"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 28546,
       "digest": "sha256:2f450f1027ae89febf4c6877df24d0196dd86bed652f9fc48d2711d0045f6b6d",
-      "download_count": 38,
+      "download_count": 40,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:35Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/latest-mac-arm64.yml"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 29156,
       "digest": "sha256:38a02616888b04adf79fa8c75d48b41e7266bdf5d3aab0ddf1c4b96bf0997736",
-      "download_count": 258,
+      "download_count": 299,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:35Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/latest-mac.yml"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 28073,
       "digest": "sha256:137080637036ae2170895146da6893d41ed2b0203614e89d63d73a132b05f466",
-      "download_count": 610,
+      "download_count": 681,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:35Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/latest.yml"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 202414714,
       "digest": "sha256:3690dd0f768967e0d98d81d433bc1d3760ea988863452919672f15f40aa798b4",
-      "download_count": 288,
+      "download_count": 316,
       "created_at": "2026-12-26T05:18:35Z",
       "updated_at": "2026-12-26T05:18:42Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-arm64-mac.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 212207,
       "digest": "sha256:8e6c167f5c7165870d1e30fe4fc887f41e6dbf92c587ccbe7e6152ffde2521c5",
-      "download_count": 33,
+      "download_count": 44,
       "created_at": "2026-12-26T05:18:35Z",
       "updated_at": "2026-12-26T05:18:36Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-arm64-mac.zip.blockmap"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 188565043,
       "digest": "sha256:e4e967e86669140a5832a78417244622185ce94e14f537f974c3cc3d2ac03776",
-      "download_count": 171,
+      "download_count": 183,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:41Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-arm64.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 197072,
       "digest": "sha256:cb91d6a729d83d56f1cb00e8d964b0d195630966e97d5a18613b8f88f9df70fa",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:35Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-arm64.dmg.blockmap"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 208621824,
       "digest": "sha256:ce2ab20896b0278b98545fa65ecdf2af334debd1ed04b20a3300b9e2593da8ed",
-      "download_count": 85,
+      "download_count": 89,
       "created_at": "2026-12-26T05:18:35Z",
       "updated_at": "2026-12-26T05:18:44Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-mac.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 172337792,
       "digest": "sha256:d43c3590d5f145f53d79de512932e86a55c3612f2fc4c040f9e1a0caa8c3a7c0",
-      "download_count": 1269,
+      "download_count": 1384,
       "created_at": "2026-12-26T05:18:35Z",
       "updated_at": "2026-12-26T05:18:51Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-setup.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 181980,
       "digest": "sha256:3fa29094e7928dbc45d18437206b6cb5d6f55a9d11f529e815200739de52f468",
-      "download_count": 285,
+      "download_count": 297,
       "created_at": "2026-12-26T05:18:36Z",
       "updated_at": "2026-12-26T05:18:37Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-setup.exe.blockmap"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 194059047,
       "digest": "sha256:d18eda4c45b73ecc0b9e75fc96b9a5aaedb201b7356299a78bed631320007da7",
-      "download_count": 79,
+      "download_count": 89,
       "created_at": "2026-12-26T05:18:34Z",
       "updated_at": "2026-12-26T05:18:42Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-x64.dmg"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 201882,
       "digest": "sha256:c43fe80c1d49e5a26eae317a1d4cd1dcffb8f00dbba29612d58ad9e1986b86fd",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-26T05:18:35Z",
       "updated_at": "2026-12-26T05:18:36Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12-x64.dmg.blockmap"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 208726133,
       "digest": "sha256:fa3eb38b232853cdfcf850815f94dbe4ebcfc1538dd8836c90b1a2b6b257112c",
-      "download_count": 62,
+      "download_count": 63,
       "created_at": "2026-12-26T05:18:36Z",
       "updated_at": "2026-12-26T05:18:54Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/LobeHub-2.3.12.AppImage"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 197735748,
       "digest": "sha256:832e16097933c79a3c4c0f64495afa1aeaa7e874021a61127aa0c8d4d3309a10",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-12-26T05:18:42Z",
       "updated_at": "2026-12-26T05:18:49Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/lobehub-desktop-2.3.12.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 158645160,
       "digest": "sha256:39dab3b43d9c145a2c5ab7eaae600e05ebd53b5a310e45506a840d16a10caeb6",
-      "download_count": 108,
+      "download_count": 122,
       "created_at": "2026-12-26T05:18:36Z",
       "updated_at": "2026-12-26T05:18:42Z",
       "browser_download_url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12/lobehub-desktop_2.3.12_amd64.deb"

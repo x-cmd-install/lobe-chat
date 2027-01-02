@@ -1,0 +1,251 @@
+about:
+  description: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
+  license: NOASSERTION
+  homepage: https://lobehub.com
+  head: c6fbfc4
+  archived: false
+  latestVersion: "v2.3.13-canary.20"
+  latestRelease: "v2.3.12"
+  latestPrerelease: "v2.3.13-canary.20"
+  collectedAt: 2027-01-02T06:50:29Z
+timeline:
+  created: 2023-05-21
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-01
+  lastRelease: 2026-12-26
+  lastPrerelease: 2027-01-01
+popularity:
+  star: 87049
+  watcher: 341
+  fork: 16521
+  release: 3272
+  contributor: 383
+  pullRequest: 17315
+  issue: 6850
+language:
+  TypeScript: 165727733
+  Go: 4891498
+  Swift: 1686688
+  JavaScript: 1210691
+  Shell: 356444
+  HTML: 285589
+  Objective-C++: 212392
+  PLpgSQL: 161559
+  C++: 157739
+  Python: 103017
+  C: 43328
+  Objective-C: 41821
+  Lua: 41709
+  Gherkin: 35020
+  CSS: 30007
+  Dockerfile: 18305
+  MDX: 11809
+  Roff: 6482
+  Jupyter Notebook: 6314
+  TeX: 1797
+  NSIS: 702
+  Jinja: 575
+totalBytes: 175031219
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 50
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 3272
+  mergedPR: 13460
+  openPR: 812
+  closedIssue: 6371
+  openIssue: 479
+  commit: 18794
+---
+path: /home/runner/.x-repo/github.com/lobehub/lobe-chat
+collectedAt: 2027-01-02T06:52:13Z
+loc:
+  TypeScript:
+    code: 3117166
+    comments: 375540
+    blanks: 435145
+    files: 22807
+  Json:
+    code: 1158081
+    comments: 0
+    blanks: 1
+    files: 1629
+  Tsx:
+    code: 570206
+    comments: 36682
+    blanks: 65840
+    files: 5569
+  Go:
+    code: 142984
+    comments: 11031
+    blanks: 11822
+    files: 719
+  Yaml:
+    code: 127970
+    comments: 2060
+    blanks: 2669
+    files: 23
+  Swift:
+    code: 30510
+    comments: 2873
+    blanks: 3171
+    files: 310
+  Sql:
+    code: 16885
+    comments: 1117
+    blanks: 2647
+    files: 293
+  JavaScript:
+    code: 14584
+    comments: 857
+    blanks: 1540
+    files: 137
+  ObjectiveCpp:
+    code: 4483
+    comments: 226
+    blanks: 606
+    files: 20
+  Html:
+    code: 3447
+    comments: 24
+    blanks: 225
+    files: 21
+  Cpp:
+    code: 3060
+    comments: 143
+    blanks: 257
+    files: 12
+  Toml:
+    code: 1965
+    comments: 116
+    blanks: 149
+    files: 56
+  Sh:
+    code: 1695
+    comments: 320
+    blanks: 161
+    files: 22
+  CHeader:
+    code: 1160
+    comments: 375
+    blanks: 271
+    files: 32
+  Protobuf:
+    code: 877
+    comments: 282
+    blanks: 173
+    files: 11
+  Css:
+    code: 843
+    comments: 66
+    blanks: 175
+    files: 10
+  Lua:
+    code: 817
+    comments: 146
+    blanks: 7
+    files: 31
+  Gherkin:
+    code: 726
+    comments: 84
+    blanks: 136
+    files: 19
+  Python:
+    code: 695
+    comments: 13
+    blanks: 114
+    files: 7
+  C:
+    code: 549
+    comments: 38
+    blanks: 56
+    files: 4
+  Dockerfile:
+    code: 269
+    comments: 128
+    blanks: 51
+    files: 3
+  Tex:
+    code: 70
+    comments: 0
+    blanks: 42
+    files: 1
+  ObjectiveC:
+    code: 69
+    comments: 2
+    blanks: 9
+    files: 1
+  Svg:
+    code: 52
+    comments: 0
+    blanks: 0
+    files: 6
+  Jupyter:
+    code: 4
+    comments: 2
+    blanks: 1
+    files: 4
+  Markdown:
+    code: 0
+    comments: 41781
+    blanks: 28903
+    files: 117
+  Text:
+    code: 0
+    comments: 2020
+    blanks: 268
+    files: 14
+total:
+  code: 5203993
+  comments: 476209
+  blanks: 554750
+  files: 31878
+---
+
+---
